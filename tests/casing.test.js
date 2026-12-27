@@ -1,0 +1,72 @@
+const test = require("node:test");
+const assert = require("node:assert");
+const { Casing } = require("./load.js");
+
+const sentence = (text, expected, unsure = [], options = {}) => test(text, () => {
+  let result = Casing.toSentenceCase(text, options);
+  assert.deepStrictEqual({ text: result.text, unsure: [...result.unsure] }, { text: expected, unsure });
+});
+const title = (text, expected, unsure = [], options = {}) => test(text, () => {
+  let result = Casing.toTitleCase(text, options);
+  assert.deepStrictEqual({ text: result.text, unsure: [...result.unsure] }, { text: expected, unsure });
+});
+
+sentence("The Impact of USAID Programs in Rural Afghanistan", "The impact of USAID programs in rural Afghanistan");
+sentence("THE IMPACT OF USAID PROGRAMS IN RURAL AFGHANISTAN", "The impact of USAID programs in rural Afghanistan");
+sentence("the impact of usaid programs in rural afghanistan", "The impact of USAID programs in rural Afghanistan");
+sentence("The impact of USAID programs in rural Afghanistan", "The impact of USAID programs in rural Afghanistan");
+sentence("UNOPS AND THE RECONSTRUCTION OF HELMAND: LESSONS FROM 2001-2014", "UNOPS and the reconstruction of Helmand: lessons from 2001-2014");
+sentence("Counterinsurgency and the United States Army in Iraq", "Counterinsurgency and the United States army in Iraq");
+sentence("World War II and the Economy of the Middle East", "World War II and the economy of the Middle East");
+sentence("Afghanistan's Endless War: State Failure and Regional Politics", "Afghanistan's endless war: state failure and regional politics");
+sentence("A Study of Kandak Formation in the Afghan Army", "A study of Kandak formation in the Afghan army", ["Kandak"]);
+sentence("A Study of Kandak Formation in the Afghan Army", "A study of kandak formation in the Afghan army", [], { context: "We study how a kandak is formed in the Afghan army." });
+sentence("COVID-19 Vaccination in Turkey: A Cross-Sectional Study", "COVID-19 vaccination in Turkey: a cross-sectional study");
+sentence("Evidence-Based Policy Making in the U.S. Department of Education", "Evidence-based policy making in the U.S. department of education");
+sentence("Organisational Behaviour and Labour Programmes", "Organisational behaviour and labour programmes");
+sentence("The Securitization of Migration in the European Union", "The securitization of migration in the European Union");
+sentence("Kabul University and the University of Oxford", "Kabul University and the University of Oxford");
+sentence("eLearning in Higher Education", "eLearning in higher education");
+sentence("Vitamin A Deficiency in Children", "Vitamin A deficiency in children");
+sentence("R&D Spending and Growth", "R&D spending and growth");
+sentence("Effects of <i>Escherichia Coli</i> on Health", "Effects of <i>Escherichia coli</i> on health", [], { context: "Effects of Escherichia coli were seen." });
+sentence("The <span class=\"nocase\">Big Push</span> Revisited in Economics", "The <span class=\"nocase\">Big Push</span> revisited in economics");
+sentence("Die Entwicklung der Stadt Berlin", "Die Entwicklung der Stadt Berlin", [], { language: "de" });
+sentence("Die Rolle der Bundeswehr in der Gesellschaft", "Die Rolle der Bundeswehr in der Gesellschaft");
+sentence("Who Governs? Democracy and Power in an American City", "Who governs? Democracy and power in an American city");
+sentence("The March 2003 Invasion of Iraq", "The March 2003 invasion of Iraq");
+sentence("Networks May Explain Trust in Institutions", "Networks may explain trust in institutions");
+sentence("NATO", "NATO");
+sentence("INTRODUCTION", "Introduction");
+sentence("Introduction", "Introduction");
+sentence("نقش زنان در افغانستان", "نقش زنان در افغانستان");
+sentence("THE US AND ITS ALLIES", "The US and its allies", ["US"]);
+sentence("BACKGROUND: WOMEN IN KABUL FACE BARRIERS. WE INTERVIEWED 20 WOMEN.", "Background: women in Kabul face barriers. We interviewed 20 women.");
+
+sentence("Post-Cold War Insurgency in Latin America", "Post-Cold War insurgency in Latin America");
+sentence("Reports of the Norwegian Refugee Council on Education", "Reports of the Norwegian Refugee Council on education");
+sentence("The Role of the Village Council in Conflict", "The role of the village council in conflict");
+sentence("Benchmarking and Developmentalizing Machine Learning", "Benchmarking and developmentalizing machine learning");
+sentence("Aid to Kabul / A. Smith ... [et al.]", "Aid to Kabul / A. Smith ... [et al.]");
+
+sentence("Women in Pre- and Post-Islamic Arabia", "Women in pre- and post-Islamic Arabia");
+title("The Status of Women under Islamic Law", "The Status of Women under Islamic Law");
+title("MDPI AG", "MDPI AG");
+title("JOURNAL OF DEVELOPMENT STUDIES", "Journal of Development Studies");
+title("journal of development studies", "Journal of Development Studies");
+title("Journal Of The American Medical Association", "Journal of the American Medical Association");
+title("CAMBRIDGE UNIVERSITY PRESS", "Cambridge University Press");
+title("cambridge university press", "Cambridge University Press");
+title("SAGE PUBLICATIONS", "SAGE Publications");
+title("Taylor & Francis", "Taylor & Francis");
+title("PLOS ONE", "PLOS One");
+title("PLoS ONE", "PLoS ONE");
+title("JAMA", "JAMA");
+title("ELSEVIER", "Elsevier");
+title("eLife", "eLife");
+title("de Gruyter", "de Gruyter");
+title("IEEE Transactions on Software Engineering", "IEEE Transactions on Software Engineering");
+title("Revista de estudios sociales", "Revista de estudios sociales");
+title("WORLD DEVELOPMENT", "World Development");
+title("central asian survey", "Central Asian Survey");
+title("Physical Review A", "Physical Review A");

@@ -1,0 +1,13 @@
+pref("extensions.auto-organize-fields.rule.extra", true);
+pref("extensions.auto-organize-fields.rule.placeholders", true);
+pref("extensions.auto-organize-fields.rule.titles", true);
+pref("extensions.auto-organize-fields.rule.abstract", true);
+pref("extensions.auto-organize-fields.rule.creators", true);
+pref("extensions.auto-organize-fields.rule.publications", true);
+pref("extensions.auto-organize-fields.rule.abbreviations", true);
+pref("extensions.auto-organize-fields.rule.numbers", true);
+pref("extensions.auto-organize-fields.rule.dates", true);
+pref("extensions.auto-organize-fields.rule.language", true);
+pref("extensions.auto-organize-fields.rule.identifiers", true);
+pref("extensions.auto-organize-fields.newItems", false);
+pref("extensions.auto-organize-fields.words", "");

@@ -1,0 +1,24 @@
+name: Bug report
+description: Something went wrong or a field was changed wrongly
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include the field, its value before and its value after.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Item type and language
+      placeholder: Journal article, English
+  - type: input
+    attributes:
+      label: Zotero and plugin version
+      placeholder: Zotero 10.0.11, plugin 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Debug output
+      description: Optional. In Zotero, use Help → Debug Output Logging. Remove anything private before posting.

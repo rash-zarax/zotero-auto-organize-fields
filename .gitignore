@@ -1,0 +1,12 @@
+# Syncthing
+.stfolder/
+.stversions/
+.stignore
+*.sync-conflict-*
+~syncthing~*
+
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules/

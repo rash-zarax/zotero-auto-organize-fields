@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Auto-organize Fields",
+  "version": "1.0.0",
+  "description": "Moves information from Extra to its own fields, removes repetitions and tidies titles, names, dates, pages and more.",
+  "author": "rash-zarax",
+  "homepage_url": "https://github.com/rash-zarax/zotero-auto-organize-fields",
+  "icons": {
+    "48": "icons/logo.svg",
+    "96": "icons/logo.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "auto-organize-fields@rash-zarax.github.io",
+      "update_url": "https://github.com/rash-zarax/zotero-auto-organize-fields/releases/latest/download/updates.json",
+      "strict_min_version": "9.0",
+      "strict_max_version": "10.*"
+    }
+  }
+}

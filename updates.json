@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "auto-organize-fields@rash-zarax.github.io": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/rash-zarax/zotero-auto-organize-fields/releases/download/v1.0.0/auto-organize-fields.xpi",
+          "update_hash": "sha256:2efc202d8487fdef73fc7363f7b6f101284f4d9243b8aac114bc1da953e1342c",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "9.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

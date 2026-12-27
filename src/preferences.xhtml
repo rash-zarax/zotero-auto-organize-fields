@@ -1,0 +1,29 @@
+<linkset>
+	<html:link rel="localization" href="auto-organize-fields.ftl"/>
+</linkset>
+<vbox class="main-section" id="auto-organize-fields-preferences">
+	<groupbox>
+		<label><html:h2 data-l10n-id="auto-organize-fields-rules-heading"></html:h2></label>
+		<checkbox data-l10n-id="auto-organize-fields-rule-extra" native="true" preference="extensions.auto-organize-fields.rule.extra"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-placeholders" native="true" preference="extensions.auto-organize-fields.rule.placeholders"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-titles" native="true" preference="extensions.auto-organize-fields.rule.titles"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-abstract" native="true" preference="extensions.auto-organize-fields.rule.abstract"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-creators" native="true" preference="extensions.auto-organize-fields.rule.creators"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-publications" native="true" preference="extensions.auto-organize-fields.rule.publications"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-abbreviations" native="true" preference="extensions.auto-organize-fields.rule.abbreviations"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-numbers" native="true" preference="extensions.auto-organize-fields.rule.numbers"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-dates" native="true" preference="extensions.auto-organize-fields.rule.dates"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-language" native="true" preference="extensions.auto-organize-fields.rule.language"/>
+		<checkbox data-l10n-id="auto-organize-fields-rule-identifiers" native="true" preference="extensions.auto-organize-fields.rule.identifiers"/>
+	</groupbox>
+	<groupbox>
+		<label><html:h2 data-l10n-id="auto-organize-fields-new-items-heading"></html:h2></label>
+		<checkbox data-l10n-id="auto-organize-fields-new-items" native="true" preference="extensions.auto-organize-fields.newItems"/>
+		<description data-l10n-id="auto-organize-fields-new-items-description"></description>
+	</groupbox>
+	<groupbox>
+		<label><html:h2 data-l10n-id="auto-organize-fields-words-heading"></html:h2></label>
+		<html:label for="auto-organize-fields-words" data-l10n-id="auto-organize-fields-words-description"></html:label>
+		<html:textarea id="auto-organize-fields-words" rows="10" spellcheck="false" preference="extensions.auto-organize-fields.words"/>
+	</groupbox>
+</vbox>
